@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Landing Page</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-white">
+
+    <!-- let first create the Navbar -->
+    <nav class="sticky top-0 z-50 bg-white border-b">
+        <div class="max-w-7xl mx-auto px-8 py-5 flex justify-between items-center">
+            <div class="font-bold text-lg">
+                ✦ Project
+            </div>
+            <div class="flex items-center gap-8 text-sm">
+                <a href="#" class="text-gray-600 hover:text-black"> Product</a>
+                <a href="#" class="text-gray-600 hover:text-black"> Solutions</a>
+                <a href="#" class="text-gray-600 hover:text-black"> Resources</a>
+                <a href="#" class="text-gray-600 hover:text-black">Pricing</a>
+                <a href="#" class="font-semibold">Log in</a>
+
+                <button class="bg-slate-900 text-white px-5 py-2 rounded">Get AI Free</button>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- this is the Hero Section -->
+    <section class="bg-gradient-to-b from-orange-50 to-white">
+        <div class="max-w-6xl mx-auto px-6 py-3 text-center">
+            <h1 class="text-5xl font-bold text-slate-800 leading-tight">
+                Write, plan, share.
+                <br>
+                With AI at your side.
+            </h1>
+            <p class="text-gray-500 mt-6 text-lg">
+                It is the connected workspace where better, faster work
+                happens. Now with AI.
+            </p>
+            <!-- the 2 Buttons -->
+            <div class="mt-10 flex justify-center gap-4">
+                <button class="bg-slate-900 text-white px-7 py-2 rounded">
+                    Get AI free →
+                </button>
+
+                <button class="bg-blue-600 text-white px-7 py-2 rounded">
+                    Request a demo
+                </button>
+            </div>
+
+            <!-- the middle Section is here where u see the image of workplace -->
+            <div class="relative mt-20 h-[420px]">
+                <!-- the workplace Image -->
+                <div class="flex justify-center">
+                    <img
+                        src="images/dashboard.jpg"
+                        alt="Dashboard"
+                        class="w-[500px] h-[380px] object-cover">
+                </div>
+        
+                <div class="absolute left-12 top-10 bg-white shadow-lg px-4 py-3 rounded">
+                    <div class="flex items-start gap-2">
+                        <div class="text-purple-600 text-xl">
+                            📋
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-sm">
+                                Tasks
+                            </h3>
+                            <p class="text-xs text-gray-500 mt-1">
+                                12 tasks completed today
+                            </p>
+            
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="absolute right-16 top-0 bg-white shadow-lg px-5 py-3 rounded">
+                    <div class="flex items-start gap-2">
+                        <div class="text-green-500 text-lg">
+                            ✔
+                        </div>
+
+                        <div>
+                            <h3 class="font-semibold text-sm">
+                                Project Status
+                            </h3>
+                            <p class="text-green-600 text-sm font-medium mt-1">
+                                On Track
+                            </p>
+                        </div>
+                    </div>
+            
+                </div>
+            
+                <div class="absolute right-20 bottom-8 bg-white shadow-lg px-4 py-3 rounded">
+                    <p class="font-semibold text-sm mb-2">
+                        Team Activity
+                    </p>
+                    <div class="flex items-center gap-2">
+                        <div class="flex -space-x-2">
+                            <img
+                                src="images/user1.avif"
+                                class="w-7 h-7 rounded-full border-2 border-white">
+                            <img
+                                src="images/user2.avif"
+                                class="w-7 h-7 rounded-full border-2 border-white">
+                            <img
+                                src="images/user3.avif"
+                                class="w-7 h-7 rounded-full border-2 border-white">
+                        </div>
+                        <p class="text-xs text-gray-500">
+                            +5 online
+                        </p>
+                    </div>
+            
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <div class="fixed bottom-6 right-6 z-50">
+        <button class="bg-slate-900 text-white w-12 h-12 rounded shadow-lg hover:bg-slate-800">
+
+            💬
+        </button>
+    </div>
+
+</body>
+</html>
